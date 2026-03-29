@@ -1,7 +1,3 @@
-# TextUtils
-TextUtils is a simple and powerful text utility web app built with Vite + React that allows users to manipulate and analyze text efficiently.
-
-
 # 📝 TextUtils
 
 TextUtils is a modern and lightweight text utility web application built using Vite and React. It provides a set of useful tools to manipulate and analyze text quickly and efficiently.
